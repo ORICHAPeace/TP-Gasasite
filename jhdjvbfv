@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UATM GASA-FORMATION</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.css">
+    <script src="./bootstrap/js/bootstrap.js"></script>
+    <script src="./jquery-3.7.1.min.js"></script>
+</head>
+<body>
+      <header style="display: flex;">
+        <div class="slog">
+          <img src="./image/logo.png" alt="logo" width="70px">
+          <div>
+            <p class="devise">UATM GASA-FORMATION</>
+            <p class="slogan">Le Générateur d'Avenir</p>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#facultes">Facultés</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+            <li><a href="#recherche">Recherche</a></li>
+            <li><a href="#hebergement">Hébergement</a></li>
+            <li><a href="#informations">Informations</a></li>
+          </ul>
+        </nav>
+      </header>
+      <section id="accueil">
+        <h2>Bienvenue à l'Université de l'Avenir</h2>
+        <p>Notre mission est de former des leaders innovants pour le monde de demain.</p>
+      </section>
+    
+      <section id="facultes">
+        <h2>Nos Facultés</h2>
+        <ul>
+          <li>Faculté des Sciences et Technologies</li>
+          <li>Faculté de Médecine</li>
+          <li>Faculté de Droit et Sciences Politiques</li>
+          <li>Faculté des Lettres et Sciences Humaines</li>
+        </ul>
+      </section>
+    
+      <section id="admissions">
+        <h2>Admissions</h2>
+        <p>Découvrez les conditions d’admission, les dates importantes et les documents requis.</p>
+      </section>
+    
+      <section id="recherche">
+        <h2>Recherche</h2>
+        <p>Nous soutenons des projets de recherche innovants dans divers domaines scientifiques.</p>
+      </section>
+    
+      <section id="hebergement">
+        <h2>Hébergement</h2>
+        <p>Des résidences universitaires modernes et sécurisées sont disponibles pour les étudiants.</p>
+      </section>
+    
+      <section id="informations">
+        <h2>Informations</h2>
+        <p>Contactez-nous : info@univ-avenir.edu | +229 90 00 00 00</p>
+        <p>Adresse : Cotonou, Bénin</p>
+      </section>
+    
+      <footer>
+        <p>&copy; 2025 Université de l'Avenir - Tous droits réservés</p>
+      </footer>
+    </body>
+</html>

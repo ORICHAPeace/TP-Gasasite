@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  
+}
+header{
+  align-items: center;
+  background-color: #004080;
+  color: white;
+  padding: 40px;
+  height: 100px;
+}
+.slog{
+  display: flex;
+  margin-left: 100px;
+  column-gap: 20px;
+}
+.slog div{
+  margin-top: 20px;
+  width: 270px;
+  font-size: 16px;
+}
+.devise{
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.slogan{
+  color: #eee;
+}
+header p{
+  text-align: justify;
+  line-height: 12px;
+}
+nav ul{
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  font-size: 18px;
+
+}
+nav{
+  margin-left: 150px;
+}
+nav ul li {
+  margin: 0 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  display: inline-block;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #004080;
+  color: white;
+}
+section {
+  padding: 40px;
+  border-bottom: 1px solid #ccc;
+}
